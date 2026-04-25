@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://bvvju7dgxnhjw"]
+
+[ext_resource type="Texture2D" uid="uid://dt4eqhiw0nmb" path="res://assets/kenney_pixel-platformer/Tiles/tile_0002.png" id="1_k4voq"]
+[ext_resource type="Texture2D" uid="uid://clh217eq0blne" path="res://assets/pixel-art-sky-background-with-clouds-cloudy-blue-sky-for-8bit-game-on-white-background-vector.jpg" id="2_ah3ca"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_74c2p"]
+size = Vector2(1151, 181)
+
+[node name="LevelOne" type="Node2D" unique_id=1476194252]
+
+[node name="suelo" type="StaticBody2D" parent="." unique_id=853353554]
+show_behind_parent = true
+top_level = true
+light_mask = 8
+visibility_layer = 8
+position = Vector2(575.39, 3)
+scale = Vector2(1151.5, 178.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="suelo" unique_id=1321181464]
+modulate = Color(0.0018410678, 0.0018410682, 0.0018410678, 1)
+self_modulate = Color(0.0018410678, 0.0018410682, 0.0018410678, 1)
+position = Vector2(-0.008, 3.3)
+scale = Vector2(0.00086843246, 0.00560224)
+shape = SubResource("RectangleShape2D_74c2p")
+
+[node name="Sprite2D" type="Sprite2D" parent="suelo" unique_id=739557261]
+position = Vector2(-0.44166863, 3.186975)
+scale = Vector2(0.0074114515, 0.06030192)
+texture = ExtResource("1_k4voq")
+
+[node name="Sprite2D2" type="Sprite2D" parent="suelo" unique_id=160302280]
+position = Vector2(-0.3271137, 3.186975)
+scale = Vector2(0.0074114515, 0.06030192)
+texture = ExtResource("1_k4voq")
+
+[node name="Sprite2D3" type="Sprite2D" parent="suelo" unique_id=1482208079]
+position = Vector2(-0.2071137, 3.186975)
+scale = Vector2(0.0074114515, 0.06030192)
+texture = ExtResource("1_k4voq")
+
+[node name="Sprite2D4" type="Sprite2D" parent="suelo" unique_id=443223397]
+position = Vector2(-0.1071137, 3.186975)
+scale = Vector2(0.0074114515, 0.06030192)
+texture = ExtResource("1_k4voq")
+
+[node name="Sprite2D5" type="Sprite2D" parent="suelo" unique_id=1088519343]
+position = Vector2(-0.007113696, 3.186975)
+scale = Vector2(0.0074114515, 0.06030192)
+texture = ExtResource("1_k4voq")
+
+[node name="Sprite2D6" type="Sprite2D" parent="suelo" unique_id=684661573]
+position = Vector2(0.09288631, 3.186975)
+scale = Vector2(0.0074114515, 0.06030192)
+texture = ExtResource("1_k4voq")
+
+[node name="Sprite2D7" type="Sprite2D" parent="suelo" unique_id=316249799]
+position = Vector2(0.19288631, 3.186975)
+scale = Vector2(0.0074114515, 0.06030192)
+texture = ExtResource("1_k4voq")
+
+[node name="Sprite2D8" type="Sprite2D" parent="suelo" unique_id=679308131]
+position = Vector2(0.29288632, 3.186975)
+scale = Vector2(0.0074114515, 0.06030192)
+texture = ExtResource("1_k4voq")
+
+[node name="Sprite2D9" type="Sprite2D" parent="suelo" unique_id=697574944]
+position = Vector2(0.3928863, 3.186975)
+scale = Vector2(0.0074114515, 0.06030192)
+texture = ExtResource("1_k4voq")
+
+[node name="Sprite2D10" type="Sprite2D" parent="suelo" unique_id=1391770381]
+position = Vector2(0.4928863, 3.186975)
+scale = Vector2(0.0074114515, 0.060301915)
+texture = ExtResource("1_k4voq")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1325867489]
+visibility_layer = 4
+z_index = 1
+position = Vector2(569.99994, 245.49998)
+scale = Vector2(1.5421054, 1.4257143)
+texture = ExtResource("2_ah3ca")

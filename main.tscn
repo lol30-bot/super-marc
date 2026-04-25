@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cp2i3rrnh53bn"]
+
+[ext_resource type="PackedScene" uid="uid://bvvju7dgxnhjw" path="res://level/level_one.tscn" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://dkbxvylcbx8gl" path="res://ratz/ratz.tscn" id="1_ig7tw"]
+
+[node name="Main" type="Node2D" unique_id=892757754]
+
+[node name="LevelOne" parent="." unique_id=1476194252 instance=ExtResource("1_0xm2m")]
+position = Vector2(-2, 1)
+
+[node name="Ratz" parent="LevelOne" unique_id=1912947701 instance=ExtResource("1_ig7tw")]
+position = Vector2(559, 337)

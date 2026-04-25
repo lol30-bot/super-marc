@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://dkbxvylcbx8gl"]
+
+[ext_resource type="Script" uid="uid://d2exgv1k26c17" path="res://ratz/ratz.gd" id="1_hemu1"]
+[ext_resource type="Texture2D" uid="uid://cyaf05xda6rl4" path="res://icon.svg" id="1_hmku7"]
+[ext_resource type="AudioStream" uid="uid://br4nu0o2u1mrw" path="res://ratz/jump.wav" id="2_2e7nf"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2e7nf"]
+size = Vector2(132, 127)
+
+[node name="Ratz" type="CharacterBody2D" unique_id=28218722]
+z_index = 2
+script = ExtResource("1_hemu1")
+
+[node name="PlatformDetector" type="RayCast2D" parent="." unique_id=1236560762]
+hit_from_inside = true
+collide_with_areas = true
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1387216534]
+texture = ExtResource("1_hmku7")
+
+[node name="Jump" type="AudioStreamPlayer2D" parent="Sprite2D" unique_id=2044214108]
+stream = ExtResource("2_2e7nf")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1207479373]
+position = Vector2(0, -0.5)
+shape = SubResource("RectangleShape2D_2e7nf")
