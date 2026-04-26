@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bsesbg237sk4s"]
+
+[ext_resource type="Texture2D" uid="uid://cj5ni73hcqc5y" path="res://assets/kenney_pixel-platformer/Tilemap/tilemap-characters.png" id="1_1xqsx"]
+
+[node name="Enemie" type="CharacterBody2D" unique_id=789501554]
+
+[node name="Enemie look" type="Sprite2D" parent="." unique_id=1729218044]
+texture = ExtResource("1_1xqsx")
+
+[node name="Enemie CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1968460584]

@@ -2,11 +2,54 @@
 
 [ext_resource type="PackedScene" uid="uid://bvvju7dgxnhjw" path="res://level/level_one.tscn" id="1_0xm2m"]
 [ext_resource type="PackedScene" uid="uid://dkbxvylcbx8gl" path="res://ratz/ratz.tscn" id="1_ig7tw"]
+[ext_resource type="Script" uid="uid://q0da0jkeohxi" path="res://character_body_2d.gd" id="2_1bvp3"]
+[ext_resource type="Texture2D" uid="uid://cj5ni73hcqc5y" path="res://assets/kenney_pixel-platformer/Tilemap/tilemap-characters.png" id="3_h2yge"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h2yge"]
+size = Vector2(12.367349, 9.943735)
+
+[sub_resource type="Curve2D" id="Curve2D_1bvp3"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 316, 515, 0, 0, 0, 0, -750, 515, 0, 0, 0, 0, -750, 850, 0, 0, 0, 0, 750, 850)
+}
+point_count = 4
 
 [node name="Main" type="Node2D" unique_id=892757754]
 
 [node name="LevelOne" parent="." unique_id=1476194252 instance=ExtResource("1_0xm2m")]
 position = Vector2(-2, 1)
 
+[node name="Enemie" type="CharacterBody2D" parent="LevelOne" unique_id=780287987]
+position = Vector2(593, -64)
+script = ExtResource("2_1bvp3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LevelOne/Enemie" unique_id=1578525519]
+z_index = 100
+position = Vector2(315.5, 515.5)
+scale = Vector2(8.166667, 8.145833)
+shape = SubResource("RectangleShape2D_h2yge")
+
+[node name="platform_detector" type="RayCast2D" parent="LevelOne/Enemie" unique_id=608613200]
+z_index = 2
+
+[node name="Path2D" type="Path2D" parent="LevelOne/Enemie" unique_id=101302597]
+curve = SubResource("Curve2D_1bvp3")
+
+[node name="PathFollow2D" type="PathFollow2D" parent="LevelOne/Enemie/Path2D" unique_id=1356358048]
+position = Vector2(316, 515)
+rotation = 3.1415927
+rotates = false
+
+[node name="Enemie" type="Sprite2D" parent="LevelOne/Enemie/Path2D/PathFollow2D" unique_id=249107557]
+z_index = 3
+texture_filter = 1
+rotation = 3.1415925
+scale = Vector2(5.5833344, 5.78125)
+texture = ExtResource("3_h2yge")
+hframes = 9
+vframes = 3
+frame = 12
+
 [node name="Ratz" parent="LevelOne" unique_id=1912947701 instance=ExtResource("1_ig7tw")]
-position = Vector2(559, 337)
+z_index = 3
+position = Vector2(124, 333)

@@ -15,6 +15,10 @@ run/main_scene="uid://cp2i3rrnh53bn"
 config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="res://icon.svg"
 
+[autoload]
+
+Global="*res://global.gd"
+
 [input]
 
 jump={

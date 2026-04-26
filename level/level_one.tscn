@@ -24,51 +24,61 @@ scale = Vector2(0.00086843246, 0.00560224)
 shape = SubResource("RectangleShape2D_74c2p")
 
 [node name="Sprite2D" type="Sprite2D" parent="suelo" unique_id=739557261]
+texture_filter = 1
 position = Vector2(-0.44166863, 3.186975)
 scale = Vector2(0.0074114515, 0.06030192)
 texture = ExtResource("1_k4voq")
 
 [node name="Sprite2D2" type="Sprite2D" parent="suelo" unique_id=160302280]
+texture_filter = 1
 position = Vector2(-0.3271137, 3.186975)
 scale = Vector2(0.0074114515, 0.06030192)
 texture = ExtResource("1_k4voq")
 
 [node name="Sprite2D3" type="Sprite2D" parent="suelo" unique_id=1482208079]
+texture_filter = 1
 position = Vector2(-0.2071137, 3.186975)
 scale = Vector2(0.0074114515, 0.06030192)
 texture = ExtResource("1_k4voq")
 
 [node name="Sprite2D4" type="Sprite2D" parent="suelo" unique_id=443223397]
+texture_filter = 1
 position = Vector2(-0.1071137, 3.186975)
 scale = Vector2(0.0074114515, 0.06030192)
 texture = ExtResource("1_k4voq")
 
 [node name="Sprite2D5" type="Sprite2D" parent="suelo" unique_id=1088519343]
+texture_filter = 1
 position = Vector2(-0.007113696, 3.186975)
 scale = Vector2(0.0074114515, 0.06030192)
 texture = ExtResource("1_k4voq")
 
 [node name="Sprite2D6" type="Sprite2D" parent="suelo" unique_id=684661573]
+texture_filter = 1
 position = Vector2(0.09288631, 3.186975)
 scale = Vector2(0.0074114515, 0.06030192)
 texture = ExtResource("1_k4voq")
 
 [node name="Sprite2D7" type="Sprite2D" parent="suelo" unique_id=316249799]
+texture_filter = 1
 position = Vector2(0.19288631, 3.186975)
 scale = Vector2(0.0074114515, 0.06030192)
 texture = ExtResource("1_k4voq")
 
 [node name="Sprite2D8" type="Sprite2D" parent="suelo" unique_id=679308131]
+texture_filter = 1
 position = Vector2(0.29288632, 3.186975)
 scale = Vector2(0.0074114515, 0.06030192)
 texture = ExtResource("1_k4voq")
 
 [node name="Sprite2D9" type="Sprite2D" parent="suelo" unique_id=697574944]
+texture_filter = 1
 position = Vector2(0.3928863, 3.186975)
 scale = Vector2(0.0074114515, 0.06030192)
 texture = ExtResource("1_k4voq")
 
 [node name="Sprite2D10" type="Sprite2D" parent="suelo" unique_id=1391770381]
+texture_filter = 1
 position = Vector2(0.4928863, 3.186975)
 scale = Vector2(0.0074114515, 0.060301915)
 texture = ExtResource("1_k4voq")

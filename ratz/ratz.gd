@@ -4,7 +4,7 @@ extends CharacterBody2D
 @warning_ignore("unused_signal")
 signal coin_collected()
 
-const JUMP_VELOCITY = -725.0
+const JUMP_VELOCITY = -850.0
 ## Maximum speed at which the player can fall.
 const TERMINAL_VELOCITY = 700
 
